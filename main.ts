@@ -8,10 +8,10 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The entry itself. Battery dying, autocorrect as a weapon, and the
-// small reckless thrill of hitting send on purpose.
+// The entry itself. Battery dying, one reckless text to the boss, and
+// the small nihilistic thrill of sending it just to feel something.
 const CONFESSION =
-  "With my last 3%, I confess I autocorrect your boss to 'Babe' and hit send just to feel something.";
+  "With my last 3%, I confess I sent your boss 'night, Babe' just to feel something.";
 
 const MAX_LENGTH = 140;
 

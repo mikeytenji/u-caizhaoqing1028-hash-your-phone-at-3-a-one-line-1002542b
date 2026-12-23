@@ -9,10 +9,10 @@ you at 3 a.m., in a single sentence of at most 140 characters.
 
 The line this program writes:
 
-> With my last 3%, I confess I autocorrect your boss to 'Babe' and hit send just to feel something.
+> With my last 3%, I confess I sent your boss 'night, Babe' just to feel something.
 
-Ninety-seven characters: a dying battery, a confession, and one
-deliberate act of autocorrect sabotage committed just to feel
+Eighty-one characters: a dying battery, a confession, and one
+deliberate goodnight text to your boss, sent just to feel
 something before the screen goes dark.
 
 ## How it works
