@@ -20,7 +20,7 @@ function main(): void {
   if (line.includes("\n") || line.includes("\r")) {
     throw new Error("entry must be a single line");
   }
-  // One confession, one sentence: terminal punctuation, no doubled spaces.
+  // One dying-phone confession, one sentence: terminal punctuation, no doubled spaces.
   if (!/[.!?]$/.test(line) || line.includes("  ")) {
     throw new Error("entry must be one clean sentence");
   }
