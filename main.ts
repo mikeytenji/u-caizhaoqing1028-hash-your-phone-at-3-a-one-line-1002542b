@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { isAbsolute, join, resolve } from "node:path";
 
 const LINE =
-  "With my last 3%, I confess I turn your flashlight on in your pocket just to feel something.";
+  "With my last 3%, I confess I autocorrect your boss to 'Babe' and hit send just to feel something.";
 
 function outputDir(): string {
   const raw = process.env.MAKEFUN_OUTPUT_DIR;
