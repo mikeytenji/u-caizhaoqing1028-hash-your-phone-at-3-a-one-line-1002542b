@@ -4,46 +4,36 @@
 [![rank](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/mikeytenji/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/rank.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
 [![reward](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/mikeytenji/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/reward.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
 
-A tiny entry for a one-line bounty: say what your phone knows about
-you at 3 a.m., in a single sentence of at most 140 characters.
-
-The line this program writes:
+## The line
 
 > With my last 3%, I confess I sent your boss 'night, Babe' just to feel something.
 
-Eighty-one characters: a dying battery, a confession, and one
-deliberate goodnight text to your boss, sent just to feel
-something before the screen goes dark.
+Eighty-one characters. A dying battery, a message that should
+never have been sent, and a reason so small it hurts: not love,
+not courage — just the need to feel something before the screen
+goes dark. The boss, the pet name, and the confession all land
+in one breath because at 3 a.m. there is no second breath.
 
 ## How it works
 
-`main.ts` holds the line as a constant, validates it before writing
-anything — non-empty, at most 140 characters, a single physical line,
-exactly one sentence, no stray surrounding whitespace — and then
-writes it to `entry.txt` in the output directory. The output
-directory comes from the `MAKEFUN_OUTPUT_DIR` environment variable,
-falling back to `/output` when the variable is unset. If any check
-fails, the program exits with an error and writes nothing.
+`main.ts` holds the line and refuses to write anything that
+breaks the shape of the entry. Before touching the disk it
+checks that the text is non-empty, stays within 140 characters,
+sits on one physical line, carries no stray edge whitespace and
+no control characters, keeps its last 3% of battery, and ends
+with exactly one piece of sentence-ending punctuation. A line
+that fails any check raises an error and nothing is written.
 
-## Run it
-
-With Node's TypeScript support:
+## Running it
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/tmp/phone3am node main.ts
-cat /tmp/phone3am/entry.txt
+MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
 ```
 
-Or compile first, then run the emitted JavaScript:
-
-```sh
-npx tsc main.ts --module nodenext --target es2022
-MAKEFUN_OUTPUT_DIR=/tmp/phone3am node main.js
-```
-
-Either way, `entry.txt` ends up containing exactly the one line
-above, followed by a newline.
+This creates the output directory if needed and writes
+`entry.txt` containing the line followed by a newline. Without
+`MAKEFUN_OUTPUT_DIR`, the program writes to `/output` instead.
 
 ## License
 
-MIT
+MIT — see `LICENSE`.
